@@ -1,9 +1,6 @@
 import httpx
-from src.transform.evening_rules import (
-    get_evening_date,
-    is_evening_event,
-    parse_paris_dt
-)
+
+from src.transform.evening_rules import get_evening_date, is_evening_event, parse_paris_dt
 
 URL = (
     "https://public.opendatasoft.com/api/explore/v2.1/catalog/datasets/"
