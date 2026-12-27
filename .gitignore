@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Environment variables and secrets
+.env.*
+!.env.example
+
+# Local data and Docker database volumes
+data/raw/
+data/processed/
+*.csv
+*.parquet
+*.db
+*.sqlite
+postgres_data/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
